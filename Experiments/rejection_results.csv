@@ -1,0 +1,5 @@
+case,outcome,error
+select_only,REJECTED,SqlParseError: No supported INSERT INTO ... VALUES statement found.
+multi_table,REJECTED,SqlParseError: Multiple tables are not supported.
+missing_values,REJECTED,SqlParseError: Dump contains no data rows.
+bad_value_count,REJECTED,SqlParseError: Value count does not match column count.

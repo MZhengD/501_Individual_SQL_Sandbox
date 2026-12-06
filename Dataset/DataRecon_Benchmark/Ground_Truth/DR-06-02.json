@@ -1,0 +1,123 @@
+{
+  "case_id": "DR-06-02",
+  "category": "duplicate_in_b",
+  "key_columns": [
+    "order_id"
+  ],
+  "compare_columns": [
+    "customer",
+    "amount",
+    "status"
+  ],
+  "configuration": {
+    "trim_whitespace": true,
+    "case_insensitive_keys": false,
+    "case_insensitive_values": false
+  },
+  "source_a_rows": 10,
+  "source_b_rows": 11,
+  "expected_matches": [
+    {
+      "row_a": 1,
+      "row_b": 1,
+      "key": [
+        "ORD-02-001"
+      ],
+      "status": "IDENTICAL",
+      "differences": []
+    },
+    {
+      "row_a": 2,
+      "row_b": 2,
+      "key": [
+        "ORD-02-002"
+      ],
+      "status": "IDENTICAL",
+      "differences": []
+    },
+    {
+      "row_a": 4,
+      "row_b": 4,
+      "key": [
+        "ORD-02-004"
+      ],
+      "status": "IDENTICAL",
+      "differences": []
+    },
+    {
+      "row_a": 5,
+      "row_b": 5,
+      "key": [
+        "ORD-02-005"
+      ],
+      "status": "IDENTICAL",
+      "differences": []
+    },
+    {
+      "row_a": 6,
+      "row_b": 6,
+      "key": [
+        "ORD-02-006"
+      ],
+      "status": "IDENTICAL",
+      "differences": []
+    },
+    {
+      "row_a": 7,
+      "row_b": 7,
+      "key": [
+        "ORD-02-007"
+      ],
+      "status": "IDENTICAL",
+      "differences": []
+    },
+    {
+      "row_a": 8,
+      "row_b": 8,
+      "key": [
+        "ORD-02-008"
+      ],
+      "status": "IDENTICAL",
+      "differences": []
+    },
+    {
+      "row_a": 9,
+      "row_b": 9,
+      "key": [
+        "ORD-02-009"
+      ],
+      "status": "IDENTICAL",
+      "differences": []
+    },
+    {
+      "row_a": 10,
+      "row_b": 10,
+      "key": [
+        "ORD-02-010"
+      ],
+      "status": "IDENTICAL",
+      "differences": []
+    }
+  ],
+  "expected_only_in_a": [],
+  "expected_only_in_b": [],
+  "expected_duplicate_groups_a": [],
+  "expected_duplicate_groups_b": [
+    {
+      "key": [
+        "ORD-02-003"
+      ],
+      "row_numbers": [
+        3,
+        11
+      ]
+    }
+  ],
+  "expected_missing_keys_a": [],
+  "expected_missing_keys_b": [],
+  "expected_ambiguous_a": [
+    3
+  ],
+  "expected_ambiguous_b": [],
+  "ground_truth_method": "Scenario-construction labels assigned before running any reconciliation engine; no DataRecon or baseline prediction is used."
+}

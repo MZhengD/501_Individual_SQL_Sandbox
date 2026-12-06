@@ -1,0 +1,13 @@
+CREATE TABLE orders (
+  record_key TEXT,
+  customer TEXT,
+  amount TEXT,
+  status TEXT
+);
+INSERT INTO orders VALUES
+('IND-010-U02', 'Customer-02', '106.00', 'PENDING'),
+('IND-010-U04', 'Customer-04', '112.00', 'PENDING'),
+('IND-010-DUP', 'Duplicate-Customer', '77.00', 'OPEN'),
+('IND-010-U01', 'Customer-01', '103.00', 'PAID'),
+('IND-010-U03', 'Customer-03', '109.00', 'PAID'),
+('IND-010-U05', 'Customer-05', '115.00', 'PAID');

@@ -1,0 +1,87 @@
+{
+  "case_id": "IND-007",
+  "category": "duplicate_in_a",
+  "source_a_rows": 7,
+  "source_b_rows": 6,
+  "key_columns": [
+    "record_key"
+  ],
+  "compare_columns": [
+    "customer",
+    "amount",
+    "status"
+  ],
+  "configuration": {
+    "trim_whitespace": true,
+    "case_insensitive_keys": false,
+    "case_insensitive_values": false
+  },
+  "expected_matches": [
+    {
+      "key": [
+        "IND-007-U01"
+      ],
+      "row_a": 1,
+      "row_b": 1,
+      "status": "IDENTICAL",
+      "differences": []
+    },
+    {
+      "key": [
+        "IND-007-U02"
+      ],
+      "row_a": 2,
+      "row_b": 2,
+      "status": "IDENTICAL",
+      "differences": []
+    },
+    {
+      "key": [
+        "IND-007-U03"
+      ],
+      "row_a": 3,
+      "row_b": 3,
+      "status": "IDENTICAL",
+      "differences": []
+    },
+    {
+      "key": [
+        "IND-007-U04"
+      ],
+      "row_a": 4,
+      "row_b": 4,
+      "status": "IDENTICAL",
+      "differences": []
+    },
+    {
+      "key": [
+        "IND-007-U05"
+      ],
+      "row_a": 5,
+      "row_b": 5,
+      "status": "IDENTICAL",
+      "differences": []
+    }
+  ],
+  "expected_only_in_a": [],
+  "expected_only_in_b": [],
+  "expected_duplicate_groups_a": [
+    {
+      "key": [
+        "IND-007-DUP"
+      ],
+      "row_numbers": [
+        6,
+        7
+      ]
+    }
+  ],
+  "expected_duplicate_groups_b": [],
+  "expected_missing_keys_a": [],
+  "expected_missing_keys_b": [],
+  "expected_ambiguous_a": [],
+  "expected_ambiguous_b": [
+    6
+  ],
+  "study_note": "Independent controlled case for the duplicate-key quarantine individual study; Ground Truth authored from generator construction, not engine output."
+}

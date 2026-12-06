@@ -1,0 +1,131 @@
+{
+  "case_id": "DR-09-01",
+  "category": "composite_key",
+  "key_columns": [
+    "order_id",
+    "line_id"
+  ],
+  "compare_columns": [
+    "customer",
+    "amount",
+    "status"
+  ],
+  "configuration": {
+    "trim_whitespace": true,
+    "case_insensitive_keys": false,
+    "case_insensitive_values": false
+  },
+  "source_a_rows": 10,
+  "source_b_rows": 10,
+  "expected_matches": [
+    {
+      "row_a": 1,
+      "row_b": 1,
+      "key": [
+        "COM-01-01",
+        "1"
+      ],
+      "status": "IDENTICAL",
+      "differences": []
+    },
+    {
+      "row_a": 2,
+      "row_b": 2,
+      "key": [
+        "COM-01-01",
+        "2"
+      ],
+      "status": "IDENTICAL",
+      "differences": []
+    },
+    {
+      "row_a": 3,
+      "row_b": 3,
+      "key": [
+        "COM-01-02",
+        "1"
+      ],
+      "status": "IDENTICAL",
+      "differences": []
+    },
+    {
+      "row_a": 4,
+      "row_b": 4,
+      "key": [
+        "COM-01-02",
+        "2"
+      ],
+      "status": "IDENTICAL",
+      "differences": []
+    },
+    {
+      "row_a": 5,
+      "row_b": 5,
+      "key": [
+        "COM-01-03",
+        "1"
+      ],
+      "status": "IDENTICAL",
+      "differences": []
+    },
+    {
+      "row_a": 6,
+      "row_b": 6,
+      "key": [
+        "COM-01-03",
+        "2"
+      ],
+      "status": "IDENTICAL",
+      "differences": []
+    },
+    {
+      "row_a": 7,
+      "row_b": 7,
+      "key": [
+        "COM-01-04",
+        "1"
+      ],
+      "status": "IDENTICAL",
+      "differences": []
+    },
+    {
+      "row_a": 8,
+      "row_b": 8,
+      "key": [
+        "COM-01-04",
+        "2"
+      ],
+      "status": "IDENTICAL",
+      "differences": []
+    },
+    {
+      "row_a": 9,
+      "row_b": 9,
+      "key": [
+        "COM-01-05",
+        "1"
+      ],
+      "status": "IDENTICAL",
+      "differences": []
+    },
+    {
+      "row_a": 10,
+      "row_b": 10,
+      "key": [
+        "COM-01-05",
+        "2"
+      ],
+      "status": "IDENTICAL",
+      "differences": []
+    }
+  ],
+  "expected_only_in_a": [],
+  "expected_only_in_b": [],
+  "expected_duplicate_groups_a": [],
+  "expected_duplicate_groups_b": [],
+  "expected_missing_keys_a": [],
+  "expected_missing_keys_b": [],
+  "expected_ambiguous_a": [],
+  "expected_ambiguous_b": [],
+  "ground_truth_method": "Scenario-construction labels assigned before running any reconciliation engine; no DataRecon or baseline prediction is used."
+}

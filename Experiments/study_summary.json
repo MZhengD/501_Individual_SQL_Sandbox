@@ -1,0 +1,19 @@
+{
+  "main_cases": 60,
+  "main_equivalent": 60,
+  "main_parse_success": 60,
+  "main_median_sql_ms": 1.4445499999737876,
+  "main_median_csv_ms": 2.367000000049302,
+  "main_median_overhead_ms": -0.9041499999966618,
+  "heldout_cases": 20,
+  "heldout_equivalent": 20,
+  "heldout_parse_success": 20,
+  "heldout_median_sql_ms": 1.0771000000886488,
+  "heldout_median_csv_ms": 2.038649999917652,
+  "rejection_checks": 4,
+  "rejections_passed": 4,
+  "syntax_variants": {
+    "column_list": 10,
+    "no_column_list": 10
+  }
+}

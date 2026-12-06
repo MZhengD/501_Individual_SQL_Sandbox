@@ -1,0 +1,29 @@
+{
+  "dataset_name": "DataRecon Lite Synthetic Reconciliation Benchmark",
+  "dataset_version": "datarecon-benchmark-v1.0",
+  "generated_on": "2026-11-16",
+  "random_seed": 20261116,
+  "case_pairs": 60,
+  "categories": {
+    "exact_match": 6,
+    "field_discrepancy": 6,
+    "only_in_a": 6,
+    "only_in_b": 6,
+    "duplicate_in_a": 6,
+    "duplicate_in_b": 6,
+    "duplicate_in_both": 6,
+    "missing_key": 6,
+    "composite_key": 6,
+    "normalization": 6
+  },
+  "source_a_records": 624,
+  "source_b_records": 624,
+  "ground_truth_cases": 60,
+  "data_origin": "Synthetic records generated for coursework; no personal or real customer records.",
+  "label_method": "Expected outputs are assigned directly from scenario construction, independently of DataRecon and baseline runs.",
+  "limitations": [
+    "Synthetic cases do not establish real-user validity or represent every operational data domain.",
+    "The benchmark evaluates deterministic selected-key reconciliation, not fuzzy entity resolution.",
+    "Case-level category counts are balanced by design; record-level class counts are not necessarily balanced."
+  ]
+}

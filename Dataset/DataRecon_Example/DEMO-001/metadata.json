@@ -1,0 +1,31 @@
+{
+  "case_id": "DEMO-001",
+  "description": "An expanded order-export example with 28 matched records (19 identical and 9 discrepant), four records only in each source, an O-004 duplicate group in A with an ambiguous B counterpart, one row with a blank order_id, matched rows with a blank customer, amount, or status, and populated non-missing fields.",
+  "key_columns": [
+    "order_id"
+  ],
+  "compare_columns": [
+    "customer",
+    "amount",
+    "status"
+  ],
+  "configuration": {
+    "trim_whitespace": true,
+    "case_insensitive_keys": false,
+    "case_insensitive_values": false
+  },
+  "expected_summary": {
+    "matched": 28,
+    "identical": 19,
+    "discrepant": 9,
+    "only_in_a": 4,
+    "only_in_b": 4,
+    "duplicate_key_rows_a": 2,
+    "duplicate_key_rows_b": 0,
+    "null_key_rows_a": 1,
+    "null_key_rows_b": 1,
+    "ambiguous_counterpart_rows_a": 0,
+    "ambiguous_counterpart_rows_b": 1
+  },
+  "data_origin": "Synthetic demonstration data; not real customer or transaction data."
+}
